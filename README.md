@@ -7,7 +7,7 @@ Small ML projects need to record runs, parameters, and metrics to compare result
 
 ## Installation
 ```bash
-pip install experiment-tracker-lite
+pip install "git+https://github.com/Trysac/u904-experiment-tracker-lite"
 ```
 
 ## Usage
